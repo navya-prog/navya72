@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+           
+<title>StyleMart – Shopping App</title>
+
+
+
+</head>
+
+<body>
+
+    <nav>
+       <li> <a href="index.html">home</a></li>
+      <li><a href="home.html">product cart</a></li>
+       <li><a href="about.html">about us</a></li>
+
+
+        
+    </nav>
+        
+
+<header>
+  <h1>StyleMart</h1>
+  <div class="cart">🛒 Cart: <span id="cartCount">0</span></div>
+  <div class="search-container">
+    <input type="text" placeholder="search products..."/>
+    <button>search</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Fashion for Everyone</h2>
+</section>
+
+
+<div class="categories">
+  <div class="category active" onclick="filterProducts('all', this)">All</div>
+  <div class="category" onclick="filterProducts('women', this)">women</div>
+  <div class="category" onclick="filterProducts('men', this)">Men </div>
+  <div class="category" onclick="filterProducts('watch', this)">Watches</div>
+  <div class="category" onclick="filterProducts('bag', this)">Bags</div>
+  <div class="category" onclick="filterProducts('shoes', this)">Shoes</div>
+</div>
+
+<div class="container">
+<div class="products">
+
+
+<div class="product women ">
+  <img src="floral dress.jpg">
+  <div class="product-info">
+    <h3>women Floral Dress</h3>
+    <span>₹449</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+
+<div class="product women ">
+  <img src="wome jeans.jpeg">
+  <div class="product-info">
+    <h3>women jeans</h3>
+    <span>₹599</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+
+
+<div class="product women">
+  <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=500&q=80">
+  <div class="product-info">
+    <h3>women Party Dress</h3>
+    <span>₹579</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product women">
+  <img src="women top.jpg">
+  <div class="product-info">
+    <h3>women top</h3>
+    <span>₹299</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+
+
+
+<div class="product men">
+  <img src="men shirt.jpg">
+  <div class="product-info">
+    <h3>Men Shirt</h3>
+    <span>₹339</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product men">
+  <img src="maen jacket.jpg">
+  <div class="product-info">
+    <h3>Men Jacket</h3>
+    <span>₹599</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product men">
+  <img src="men pant.webp">
+  <div class="product-info">
+    <h3>Men pant</h3>
+    <span>₹599</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product men">
+  <img src="men kurti.jpg">
+  <div class="product-info">
+    <h3>Men kurti</h3>
+    <span>₹399</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="product watch">
+  <img src="watch.webp">
+  <div class="product-info">
+    <h3> Watch</h3>
+    <span>₹399</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product watch">
+  <img src="watch1.jpg">
+  <div class="product-info">
+    <h3> Watch</h3>
+    <span>₹499</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product watch">
+  <img src="watch2.webp">
+  <div class="product-info">
+    <h3> Watch</h3>
+    <span>₹299</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product watch">
+  <img src="watch3.jpg">
+  <div class="product-info">
+    <h3> Watch</h3>
+    <span>₹1199</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product bag">
+  <img src="leather bag.jpg">
+  <div class="product-info">
+    <h3>Leather Bag</h3>
+    <span>₹499</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+<div class="product bag">
+  <img src="traditional bag.jpg">
+  <div class="product-info">
+    <h3>traditional  Bag</h3>
+    <span>₹349</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product bag">
+  <img src="backpack bag.webp">
+  <div class="product-info">
+    <h3>  Bag</h3>
+    <span>₹249</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product bag">
+  <img src="bag34.png">
+  <div class="product-info">
+    <h3> Bag</h3>
+    <span>₹349</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+
+
+
+
+<div class="product shoes">
+  <img src="running shoes.jfif">
+  <div class="product-info">
+    <h3>Running Shoes</h3>
+    <span>₹999</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product shoes">
+  <img src="formal shoe.jpg">
+  <div class="product-info">
+    <h3>Formal Shoes</h3>
+    <span>₹999</span>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 StyleMart – All Rights Reserved
+</footer>
+
+<script>
+let cart = 0;
+
+function addToCart(){
+  cart++;
+  document.getElementById("cartCount").innerText = cart;
+}
+
+function filterProducts(category, el){
+  document.querySelectorAll(".category").forEach(c => c.classList.remove("active"));
+  el.classList.add("active");
+
+  document.querySelectorAll(".product").forEach(p => {
+    if(category === "all" || p.classList.contains(category)){
+      p.style.display = "block";
+    } else {
+      p.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
